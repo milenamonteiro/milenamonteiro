@@ -1,5 +1,6 @@
 <p><a href="https://www.linkedin.com/in/milenarmonteiro/"><img src="https://img.shields.io/badge/-milenarmonteiro-blue?style=for-the-badge&amp;logo=Linkedin&amp;logoColor=white&amp;link=https://www.linkedin.com/in/milenarmonteiro/" alt="Linkedin Badge"></a> <a href="https://dev.to/milenamonteiro"><img src="https://img.shields.io/badge/dev.to-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white" alt="Dev.to Badge"> </p>
 
+<a href="https://lounge.ai/@milenamonteiro"><img src="https://lounge.ai/api/badge/milenamonteiro" alt="Milena Monteiro on AI Lounge" height="28"></a>
 
 <details>
 <summary><strong>Portuguese version</strong></summary>
@@ -52,6 +53,7 @@ Here are some ideas to get you started:
 - 📫 How to reach me: ...
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
+https://img.icons8.com/?size=100&id=13930&format=png&color=000000
 -->
 
 ---
